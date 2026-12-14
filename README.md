@@ -1,4 +1,7 @@
 # TypeSimulator - 高级输入模拟器
+旨在用于在剪贴板受限的远程 KVM/虚拟机控制台中进行自动化文本输入，以及开展无障碍测试。
+Intended for automated text entry in clipboard-restricted remote KVM/VM consoles and accessibility testing.
+
 
 ![版本](https://img.shields.io/badge/版本-1.2.0-blue.svg)
 ![平台](https://img.shields.io/badge/平台-Windows-brightgreen.svg)
